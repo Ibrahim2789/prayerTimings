@@ -15,7 +15,7 @@ A simple C# app to fetch **Namaz / Prayer Times** for a given location using API
 * Internet access (to call the external API)
 * (Optional) API key if the API requires one
 
-## 🚀 How to Run (Console)
+## How to Run (Console)
 
 1. Clone the repo:
 
