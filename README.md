@@ -11,7 +11,7 @@ A simple C# app to fetch **Namaz / Prayer Times** for a given location using API
 
 ## 🛠 Requirements
 
-* .NET SDK (6, 7, 8, or whichever your project targets)
+* .NET SDK (.NET 9.0)
 * Internet access (to call the external API)
 * (Optional) API key if the API requires one
 
